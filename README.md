@@ -6,7 +6,6 @@
 [![Build Status][ci-badge]][ci-url]
 [![Discord chat][discord-badge]][discord-url]
 <!-- [![Code Coverage][code-coverage-badge]][code-coverage-url] -->
-<!-- [![CodSpeed Badge][codspeed-badge]][codspeed-url] -->
 
 </div>
 
@@ -106,8 +105,6 @@ Compared to the original `index_vec`:
 [ci-url]: https://github.com/oxc-project/oxc-index-vec/actions/workflows/ci.yml?query=event%3Apush+branch%3Amain
 [code-coverage-badge]: https://codecov.io/github/oxc-project/oxc-index-vec/branch/main/graph/badge.svg
 [code-coverage-url]: https://codecov.io/gh/oxc-project/oxc-index-vec
-[codspeed-badge]: https://img.shields.io/endpoint?url=https://codspeed.io/badge.json
-[codspeed-url]: https://codspeed.io/oxc-project/oxc-index-vec
 [crates-badge]: https://img.shields.io/crates/d/oxc_index?label=crates.io
 [crates-url]: https://crates.io/crates/oxc_index
 [docs-badge]: https://img.shields.io/docsrs/oxc_index
