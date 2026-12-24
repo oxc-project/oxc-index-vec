@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.0.2](https://github.com/oxc-project/oxc-index-vec/compare/v5.0.1...v5.0.2) - 2026-12-24
+
+### Other
+
+- remove commented-out CodSpeed badge ([#220](https://github.com/oxc-project/oxc-index-vec/pull/220))
+
 ## [5.0.1](https://github.com/oxc-project/oxc-index-vec/compare/v5.0.0...v5.0.1) - 2026-11-17
 
 ### Fixed
